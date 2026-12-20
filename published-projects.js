@@ -1,15 +1,5 @@
 window.publishedProjects = [
   {
-    id: "jackpot",
-    title: "Jackpot",
-    description: "Slot machine jackpot animation created in Spine.",
-    type: "video",
-    src: "./jackpot.mp4",
-    format: "MP4",
-    tags: ["Spine"],
-    storage: "project",
-  },
-  {
   id: "coolinart",
   title: "coolinart",
   description: "Saved in this browser for preview and portfolio review.",
